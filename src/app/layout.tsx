@@ -64,6 +64,20 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="pt-BR" className={`${montserrat.variable} ${openSans.variable}`}>
+      <head>
+        {/* Google Tag Manager — monitoramento de acessos */}
+        <script
+          async
+          src="https://www.googletagmanager.com/gtm.js?id=GTM-KX2PK3TK"
+        />
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());`,
+          }}
+        />
+      </head>
       <body>
         <a href="#conteudo" className="skip-link">
           Pular para o conteúdo
